@@ -41,7 +41,7 @@ def callback():
     signature = request.headers['X-Line-Signature']
 
     # get request body as text
-    body = request.get_data(as_text=True)
+    body = request.get_data(as_text=true)
     app.logger.info("Request body: " + body)
 
     # handle webhook body
@@ -320,7 +320,7 @@ def handle_message(event):
           {
             "type": "text",
             "text": "鄉道茶語｜",
-            "wrap": True,
+            "wrap": true,
             "weight": "bold",
             "size": "xl",
             "gravity": "top",
@@ -345,7 +345,7 @@ def handle_message(event):
           {
             "type": "text",
             "text": "曲徑通幽，遠塵歸野。沿著鄉道而來，讓城市的喧囂漸行漸遠，只需一步，便能抵達心之所向。",
-            "wrap": True,
+            "wrap": true,
             "size": "xs"
           }
         ]
@@ -399,7 +399,7 @@ def handle_message(event):
           {
             "type": "text",
             "text": "鄉道茶語｜",
-            "wrap": True,
+            "wrap": true,
             "weight": "bold",
             "size": "xl",
             "gravity": "top",
@@ -424,7 +424,7 @@ def handle_message(event):
           {
             "type": "text",
             "text": "茶屋之外，是寫滿故事的小路。隨興選一條，或通往綠蔭深處，或遇見稻浪翻騰，讓步伐決定風景，讓心境丈量遠方。",
-            "wrap": True,
+            "wrap": true,
             "size": "xs"
           }
         ]
@@ -520,7 +520,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -612,7 +612,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -703,7 +703,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -794,7 +794,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -864,7 +864,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -934,7 +934,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1017,7 +1017,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1108,7 +1108,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1199,7 +1199,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1269,7 +1269,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1352,7 +1352,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1443,7 +1443,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1534,7 +1534,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1604,7 +1604,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1674,7 +1674,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -1909,7 +1909,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2079,7 +2079,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2164,7 +2164,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2249,7 +2249,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2334,7 +2334,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2419,7 +2419,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2504,7 +2504,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
@@ -2589,7 +2589,7 @@ def handle_message(event):
                     "color": "#ebebeb",
                     "size": "sm",
                     "flex": 0,
-                    "wrap": True
+                    "wrap": true
                   }
                 ],
                 "spacing": "lg"
