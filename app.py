@@ -2845,3 +2845,140 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='包棟方案說明',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
+        elif text =='#房型介紹':
+            line_flex_json = {
+  "type": "bubble",
+  "hero": {
+    "type": "image",
+    "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg",
+    "size": "full",
+    "aspectRatio": "2:2",
+    "aspectMode": "cover",
+    "margin": "none",
+    "offsetTop": "none",
+    "offsetBottom": "none"
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "text",
+        "text": "房型介紹｜Room Types",
+        "size": "xl",
+        "align": "center",
+        "weight": "bold",
+        "offsetTop": "none",
+        "wrap": true
+      },
+      {
+        "type": "box",
+        "layout": "baseline",
+        "margin": "md",
+        "contents": []
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "margin": "lg",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "baseline",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
+                "wrap": true,
+                "color": "#666666",
+                "size": "xs",
+                "flex": 5,
+                "offsetTop": "none"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "none",
+    "contents": [
+      {
+        "type": "button",
+        "action": {
+          "type": "message",
+          "label": "沉香房",
+          "text": "#沉香房型資訊"
+        },
+        "height": "sm",
+        "margin": "none"
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "檀香房",
+          "text": "#檀香房型資訊"
+        }
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "艾草房",
+          "text": "#艾草房型資訊"
+        }
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "入住須知",
+          "text": "#入住須知"
+        }
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [],
+        "margin": "sm"
+      }
+    ],
+    "flex": 0,
+    "margin": "none",
+    "borderWidth": "none",
+    "offsetTop": "xs",
+    "offsetBottom": "xs",
+    "offsetStart": "xs",
+    "offsetEnd": "xs",
+    "paddingAll": "xs",
+    "paddingTop": "none",
+    "paddingBottom": "none",
+    "paddingStart": "none",
+    "paddingEnd": "none"
+  },
+  "size": "mega",
+  "styles": {
+    "hero": {},
+    "footer": {}
+  }
+}
+            line_flex_str = json.dumps(line_flex_json)
+            line_bot_api.reply_message(
+                ReplyMessageRequest(
+                    reply_token=event.reply_token,
+                    messages=[FlexMessage(alt_text='房型介紹',contents=FlexContainer.from_json(line_flex_str))]
+                )
+            )
+
