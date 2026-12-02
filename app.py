@@ -230,7 +230,6 @@ def handle_message(event):
             )
         elif text =='探尋鄉道':
             line_flex_json = {
-                {
   "type": "bubble",
   "hero": {
     "type": "image",
