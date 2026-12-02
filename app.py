@@ -57,145 +57,357 @@ def handle_message(event):
     text = event.message.text
     with ApiClient(configuration) as api_client:
         line_bot_api = MessagingApi(api_client)
-
-if text =='探尋鄉道':
+        if text == '探尋鄉道':
             line_flex_json = {
-  "type": "bubble",
-  "hero": {
-    "type": "image",
-    "url": "https://i.imgur.com/TZZorzt.jpeg",
-    "size": "full",
-    "aspectRatio": "2:2",
-    "aspectMode": "cover",
-    "margin": "none",
-    "offsetTop": "none",
-    "offsetBottom": "none"
-  },
-  "body": {
-    "type": "box",
-    "layout": "vertical",
-    "contents": [
-      {
-        "type": "text",
-        "text": "鄉道茶屋｜About",
-        "size": "xl",
-        "align": "center",
-        "weight": "bold",
-        "offsetTop": "none",
-        "wrap": true
+  "type": "carousel",
+  "contents": [
+    {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "size": "full",
+        "aspectRatio": "2:2",
+        "aspectMode": "cover",
+        "url": "https://i.imgur.com/TZZorzt.jpeg"
       },
-      {
-        "type": "box",
-        "layout": "baseline",
-        "margin": "md",
-        "contents": []
-      },
-      {
+      "body": {
         "type": "box",
         "layout": "vertical",
-        "margin": "lg",
         "spacing": "sm",
         "contents": [
           {
-            "type": "box",
-            "layout": "baseline",
-            "spacing": "sm",
+            "type": "text",
+            "text": "鄉道茶語｜",
+            "wrap": True,
+            "weight": "bold",
+            "size": "xl",
+            "gravity": "top",
+            "align": "center",
             "contents": [
               {
-                "type": "text",
-                "text": "一條鄉道，連接著田野與茶香；一間茶屋，安放著歲月與風聲。在這裡，時間慢了下來，讓人得以停步，細品茶湯、靜聽自然，尋回心之所安。",
-                "wrap": true,
-                "color": "#666666",
-                "size": "xs",
-                "flex": 5,
-                "offsetTop": "none"
+                "type": "span",
+                "text": "鄉道茶屋｜"
+              },
+              {
+                "type": "span",
+                "text": "About",
+                "size": "lg"
               }
             ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "contents": []
+          },
+          {
+            "type": "text",
+            "text": "一條鄉道，連接著田野與茶香；一間茶屋，安放著歲月與風聲。在這裡，時間慢了下來，讓人得以停步，細品茶湯、靜聽自然，尋回心之所安。",
+            "wrap": True,
+            "size": "xs"
+          }
+        ]
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "xxl",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "初心理念",
+              "text": "#初心理念"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "環境一隅",
+              "text": "#環境一隅"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#常見問題",
+              "label": "常見問題"
+            }
           }
         ]
       }
-    ]
-  },
-  "footer": {
-    "type": "box",
-    "layout": "vertical",
-    "spacing": "none",
-    "contents": [
-      {
-        "type": "button",
-        "action": {
-          "type": "message",
-          "label": "初心理念",
-          "text": "#初心理念"
-        },
-        "height": "sm",
-        "margin": "none"
+    },
+    {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "size": "full",
+        "aspectRatio": "2:2",
+        "aspectMode": "cover",
+        "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg"
       },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "環境一隅",
-          "text": "#環境一隅"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "常見問題",
-          "text": "#常見問題"
-        }
-      },
-      {
+      "body": {
         "type": "box",
         "layout": "vertical",
-        "contents": [],
-        "margin": "sm"
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "text",
+            "text": "鄉道茶語｜",
+            "wrap": True,
+            "weight": "bold",
+            "size": "xl",
+            "gravity": "top",
+            "align": "center",
+            "contents": [
+              {
+                "type": "span",
+                "text": "居所篇章｜"
+              },
+              {
+                "type": "span",
+                "text": "Room Types",
+                "size": "lg"
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "contents": []
+          },
+          {
+            "type": "text",
+            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
+            "wrap": True,
+            "size": "xs"
+          }
+        ]
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "沉香房",
+              "text": "#沉香房型資訊"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "檀香房",
+              "text": "#檀香房型資訊"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#艾草房型資訊",
+              "label": "艾草房"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#入住須知",
+              "label": "入住須知"
+            }
+          }
+        ]
       }
-    ],
-    "flex": 0,
-    "margin": "none",
-    "borderWidth": "none",
-    "offsetTop": "xs",
-    "offsetBottom": "xs",
-    "offsetStart": "xs",
-    "offsetEnd": "xs",
-    "paddingAll": "xs",
-    "paddingTop": "none",
-    "paddingBottom": "none",
-    "paddingStart": "none",
-    "paddingEnd": "none"
-  },
-  "size": "mega",
-  "styles": {
-    "hero": {},
-    "footer": {}
-  }
-}
-                            line_flex_str = json.dumps(line_flex_json)
+    },
+    {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "size": "full",
+        "aspectRatio": "2:2",
+        "aspectMode": "cover",
+        "url": "https://i.imgur.com/cfRzPMZ.jpeg"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "text",
+            "text": "鄉道茶語｜",
+            "wrap": True,
+            "weight": "bold",
+            "size": "xl",
+            "gravity": "top",
+            "align": "center",
+            "contents": [
+              {
+                "type": "span",
+                "text": "啟程指南｜"
+              },
+              {
+                "type": "span",
+                "text": "Traffic Guidance",
+                "size": "lg"
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "contents": []
+          },
+          {
+            "type": "text",
+            "text": "曲徑通幽，遠塵歸野。沿著鄉道而來，讓城市的喧囂漸行漸遠，只需一步，便能抵達心之所向。",
+            "wrap": True,
+            "size": "xs"
+          }
+        ]
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "xxl",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "鄉道地址",
+              "text": "#鄉道地址"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "uri",
+              "label": "開車必看",
+              "uri": "https://www.youtube.com/playlist?list=PLcWAIlKa95I9BWt9o5phqdXyiyFEASMex"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#大眾交通",
+              "label": "大眾交通"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "size": "full",
+        "aspectRatio": "2:2",
+        "aspectMode": "cover",
+        "url": "https://liveyilan.com/wp-content/uploads/2024/08/187979-696x522.jpg"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "text",
+            "text": "鄉道茶語｜",
+            "wrap": True,
+            "weight": "bold",
+            "size": "xl",
+            "gravity": "top",
+            "align": "center",
+            "contents": [
+              {
+                "type": "span",
+                "text": "茶屋漫遊誌｜"
+              },
+              {
+                "type": "span",
+                "text": "Travel Map",
+                "size": "lg"
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "contents": []
+          },
+          {
+            "type": "text",
+            "text": "茶屋之外，是寫滿故事的小路。隨興選一條，或通往綠蔭深處，或遇見稻浪翻騰，讓步伐決定風景，讓心境丈量遠方。",
+            "wrap": True,
+            "size": "xs"
+          }
+        ]
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "xxl",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "鄉道散步地圖",
+              "text": "#鄉道散步地圖"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "uri",
+              "label": "宜蘭精選景點地圖",
+              "uri": "http://reurl.cc/zpj9p6"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#管家深度漫遊",
+              "label": "管家深度漫遊"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}           
+            line_flex_str = json.dumps(line_flex_json)
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
                     messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-        elif text =='房型介紹':
+        elif text =='預約一場慢旅':
             line_flex_json = {
   "type": "bubble",
+  "size": "mega",
   "hero": {
     "type": "image",
-    "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg",
+    "url": "https://liveyilan.com/wp-content/uploads/2025/04/進入官網-2.png",
     "size": "full",
     "aspectRatio": "2:2",
     "aspectMode": "cover",
-    "margin": "none",
-    "offsetTop": "none",
-    "offsetBottom": "none"
+    "action": {
+      "type": "uri",
+      "uri": "https://liveyilan.com/countryroad/"
+    }
   },
   "body": {
     "type": "box",
@@ -203,121 +415,86 @@ if text =='探尋鄉道':
     "contents": [
       {
         "type": "text",
-        "text": "房型介紹｜Room Types",
-        "size": "xl",
-        "align": "center",
+        "text": "預約一場慢旅",
         "weight": "bold",
-        "offsetTop": "none",
-        "wrap": true
+        "size": "xl",
+        "align": "center"
       },
       {
         "type": "box",
         "layout": "baseline",
-        "margin": "md",
-        "contents": []
-      },
-      {
-        "type": "box",
-        "layout": "vertical",
-        "margin": "lg",
-        "spacing": "sm",
         "contents": [
           {
-            "type": "box",
-            "layout": "baseline",
-            "spacing": "sm",
-            "contents": [
-              {
-                "type": "text",
-                "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
-                "wrap": true,
-                "color": "#666666",
-                "size": "xs",
-                "flex": 5,
-                "offsetTop": "none"
-              }
-            ]
+            "type": "text",
+            "text": "預約一場慢旅，為身心留白。輕點指間，茶香與田野已在遠方靜候您的到來。",
+            "size": "xs",
+            "wrap": True,
+            "margin": "none"
           }
         ]
       }
-    ]
+    ],
+    "spacing": "sm"
   },
   "footer": {
     "type": "box",
-    "layout": "vertical",
-    "spacing": "none",
+    "layout": "horizontal",
+    "spacing": "sm",
     "contents": [
       {
-        "type": "button",
-        "action": {
-          "type": "message",
-          "label": "沉香房",
-          "text": "#沉香房"
-        },
-        "height": "sm",
-        "margin": "none"
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "檀香房",
-          "text": "#檀香房"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "艾草房",
-          "text": "#艾草房"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "入住須知",
-          "text": "#入住須知"
-        }
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "優惠方案說明",
+              "text": "#優惠方案說明"
+            },
+            "margin": "none"
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "包棟方案說明",
+              "text": "#包棟方案說明"
+            }
+          }
+        ]
       },
       {
         "type": "box",
         "layout": "vertical",
-        "contents": [],
-        "margin": "sm"
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "uri",
+              "label": "鄉道線上預約",
+              "uri": "https://booking.owlting.com/countryroad?lang=zh_TW&adult=1&child=0&infant=0"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "私訊人工預約",
+              "text": "#私訊人工預約-鄉"
+            }
+          }
+        ]
       }
     ],
-    "flex": 0,
-    "margin": "none",
-    "borderWidth": "none",
-    "offsetTop": "xs",
-    "offsetBottom": "xs",
-    "offsetStart": "xs",
-    "offsetEnd": "xs",
-    "paddingAll": "xs",
-    "paddingTop": "none",
-    "paddingBottom": "none",
-    "paddingStart": "none",
-    "paddingEnd": "none"
-  },
-  "size": "mega",
-  "styles": {
-    "hero": {},
-    "footer": {}
+    "flex": 0
   }
 }
             line_flex_str = json.dumps(line_flex_json)
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='房型介紹',contents=FlexContainer.from_json(line_flex_str))]
+                    messages=[FlexMessage(alt_text='預約一場慢旅',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
         elif text =='分館拾光':
@@ -2668,5 +2845,3 @@ if text =='探尋鄉道':
                     messages=[FlexMessage(alt_text='包棟方案說明',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-
-
