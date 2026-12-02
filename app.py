@@ -393,7 +393,7 @@ def handle_message(event):
                     reply_token=event.reply_token,
                     messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
                 )
-            ) 
+            )
         elif text =='預約一場慢旅':
             line_flex_json = {
   "type": "bubble",
@@ -2845,3 +2845,5 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='包棟方案說明',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
+
+
