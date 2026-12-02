@@ -57,176 +57,10 @@ def handle_message(event):
     text = event.message.text
     with ApiClient(configuration) as api_client:
         line_bot_api = MessagingApi(api_client)
-        if text == '探尋鄉道':
+        if text == '入住指南':
             line_flex_json = {
   "type": "carousel",
   "contents": [
-    {
-      "type": "bubble",
-      "hero": {
-        "type": "image",
-        "size": "full",
-        "aspectRatio": "2:2",
-        "aspectMode": "cover",
-        "url": "https://i.imgur.com/TZZorzt.jpeg"
-      },
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "text",
-            "text": "鄉道茶語｜",
-            "wrap": True,
-            "weight": "bold",
-            "size": "xl",
-            "gravity": "top",
-            "align": "center",
-            "contents": [
-              {
-                "type": "span",
-                "text": "鄉道茶屋｜"
-              },
-              {
-                "type": "span",
-                "text": "About",
-                "size": "lg"
-              }
-            ]
-          },
-          {
-            "type": "box",
-            "layout": "baseline",
-            "contents": []
-          },
-          {
-            "type": "text",
-            "text": "一條鄉道，連接著田野與茶香；一間茶屋，安放著歲月與風聲。在這裡，時間慢了下來，讓人得以停步，細品茶湯、靜聽自然，尋回心之所安。",
-            "wrap": True,
-            "size": "xs"
-          }
-        ]
-      },
-      "footer": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "xxl",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "初心理念",
-              "text": "#初心理念"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "環境一隅",
-              "text": "#環境一隅"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#常見問題",
-              "label": "常見問題"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "type": "bubble",
-      "hero": {
-        "type": "image",
-        "size": "full",
-        "aspectRatio": "2:2",
-        "aspectMode": "cover",
-        "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg"
-      },
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "text",
-            "text": "鄉道茶語｜",
-            "wrap": True,
-            "weight": "bold",
-            "size": "xl",
-            "gravity": "top",
-            "align": "center",
-            "contents": [
-              {
-                "type": "span",
-                "text": "居所篇章｜"
-              },
-              {
-                "type": "span",
-                "text": "Room Types",
-                "size": "lg"
-              }
-            ]
-          },
-          {
-            "type": "box",
-            "layout": "baseline",
-            "contents": []
-          },
-          {
-            "type": "text",
-            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
-            "wrap": True,
-            "size": "xs"
-          }
-        ]
-      },
-      "footer": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "沉香房",
-              "text": "#沉香房型資訊"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "檀香房",
-              "text": "#檀香房型資訊"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#艾草房型資訊",
-              "label": "艾草房"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#入住須知",
-              "label": "入住須知"
-            }
-          }
-        ]
-      }
-    },
     {
       "type": "bubble",
       "hero": {
@@ -388,6 +222,133 @@ def handle_message(event):
   ]
 }           
             line_flex_str = json.dumps(line_flex_json)
+            line_bot_api.reply_message(
+                ReplyMessageRequest(
+                    reply_token=event.reply_token,
+                    messages=[FlexMessage(alt_text='入住指南',contents=FlexContainer.from_json(line_flex_str))]
+                )
+            )
+        elif text =='探尋鄉道':
+            line_flex_json = {
+                {
+  "type": "bubble",
+  "hero": {
+    "type": "image",
+    "url": "https://i.imgur.com/TZZorzt.jpeg",
+    "size": "full",
+    "aspectRatio": "2:2",
+    "aspectMode": "cover",
+    "margin": "none",
+    "offsetTop": "none",
+    "offsetBottom": "none"
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "text",
+        "text": "鄉道茶屋｜About",
+        "size": "xl",
+        "align": "center",
+        "weight": "bold",
+        "offsetTop": "none",
+        "wrap": true
+      },
+      {
+        "type": "box",
+        "layout": "baseline",
+        "margin": "md",
+        "contents": []
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "margin": "lg",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "baseline",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "一條鄉道，連接著田野與茶香；一間茶屋，安放著歲月與風聲。在這裡，時間慢了下來，讓人得以停步，細品茶湯、靜聽自然，尋回心之所安。",
+                "wrap": true,
+                "color": "#666666",
+                "size": "xs",
+                "flex": 5,
+                "offsetTop": "none"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "none",
+    "contents": [
+      {
+        "type": "button",
+        "action": {
+          "type": "message",
+          "label": "初心理念",
+          "text": "#初心理念"
+        },
+        "height": "sm",
+        "margin": "none"
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "環境一隅",
+          "text": "#環境一隅"
+        }
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "常見問題",
+          "text": "#常見問題"
+        }
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [],
+        "margin": "sm"
+      }
+    ],
+    "flex": 0,
+    "margin": "none",
+    "borderWidth": "none",
+    "offsetTop": "xs",
+    "offsetBottom": "xs",
+    "offsetStart": "xs",
+    "offsetEnd": "xs",
+    "paddingAll": "xs",
+    "paddingTop": "none",
+    "paddingBottom": "none",
+    "paddingStart": "none",
+    "paddingEnd": "none"
+  },
+  "size": "mega",
+  "styles": {
+    "hero": {},
+    "footer": {}
+  }
+}
+                            line_flex_str = json.dumps(line_flex_json)
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
