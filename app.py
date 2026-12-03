@@ -2978,7 +2978,7 @@ def handle_message(event):
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='房型介紹',contents=FlexContainer.from_json(line_flex_str))]
+                    messages=[FlexMessage(alt_text='房型資訊',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
 
