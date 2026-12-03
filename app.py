@@ -213,7 +213,7 @@ def handle_message(event):
             "action": {
               "type": "message",
               "text": "#私藏咖啡廳",
-              "label": "#私藏咖啡廳"
+              "label": "私藏咖啡廳"
             }
           }
         ]
@@ -226,7 +226,7 @@ def handle_message(event):
         "size": "full",
         "aspectRatio": "2:2",
         "aspectMode": "cover",
-        "url": "https://liveyilan.com/wp-content/uploads/2025/04/進入官網-2.png"
+        "url": "https://liveyilan.com/wp-content/uploads/2026/12/DSC0464_00435-1-min-e1796282790949.jpg"
       },
       "body": {
         "type": "box",
@@ -292,7 +292,7 @@ def handle_message(event):
             "action": {
               "type": "message",
               "text": "#鄉道早餐",
-              "label": "#鄉道早餐"
+              "label": "鄉道早餐"
             }
           }
         ]
