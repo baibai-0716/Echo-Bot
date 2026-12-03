@@ -569,7 +569,15 @@ def handle_message(event):
           "label": "艾草房",
           "text": "#艾草房型資訊"
         }
-      }
+      },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#常見問題",
+              "label": "常見問題"
+            }
+          }
     ],
     "flex": 0
   }
