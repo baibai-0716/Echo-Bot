@@ -385,7 +385,7 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-        elif text =='#房型介紹':
+        elif text =='房型介紹':
             line_flex_json = {
   "type": "bubble",
   "hero": {
