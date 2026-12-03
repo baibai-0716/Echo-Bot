@@ -502,7 +502,7 @@ def handle_message(event):
   "type": "bubble",
   "hero": {
     "type": "image",
-    "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/w0U89mPqW7ukKc0m6W4nK3kAulIqpwHUo01sGChJ.jpeg",
+    "url": "https://i.imgur.com/TZZorzt.jpeg",
     "size": "full",
     "aspectRatio": "2:2",
     "aspectMode": "cover"
@@ -513,7 +513,7 @@ def handle_message(event):
     "contents": [
       {
         "type": "text",
-        "text": "分館拾光",
+        "text": "居所篇章｜Room Types",
         "weight": "bold",
         "size": "xl",
         "align": "center"
@@ -526,7 +526,7 @@ def handle_message(event):
         "contents": [
           {
             "type": "text",
-            "text": "松風輕語，溫泉映月，一隅寧靜，拾起光陰的柔和溫度。置身於此，便是與自然共鳴的美好時刻。",
+            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
             "size": "sm",
             "margin": "none",
             "wrap": True
@@ -546,8 +546,8 @@ def handle_message(event):
         "height": "sm",
         "action": {
           "type": "message",
-          "label": "空間介紹",
-          "text": "#空間介紹"
+          "label": "沉香房",
+          "text": "#沉香房型資訊"
         }
       },
       {
@@ -556,8 +556,8 @@ def handle_message(event):
         "height": "sm",
         "action": {
           "type": "message",
-          "label": "溫泉湯屋",
-          "text": "#溫泉湯屋"
+          "label": "檀香房",
+          "text": "#檀香房型資訊"
         }
       },
       {
@@ -566,8 +566,8 @@ def handle_message(event):
         "height": "sm",
         "action": {
           "type": "message",
-          "label": "私訊人工預約",
-          "text": "#私訊人工預約-松"
+          "label": "艾草房",
+          "text": "#艾草房型資訊"
         }
       }
     ],
