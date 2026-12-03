@@ -393,7 +393,7 @@ def handle_message(event):
                     reply_token=event.reply_token,
                     messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
                 )
-            )
+            ) 
         elif text =='#艾草房型資訊':
             line_flex_json = {
   "type": "carousel",
@@ -1787,785 +1787,6 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='環境一隅',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-        elif text =='#空間介紹':
-            line_flex_json = {
-  "type": "carousel",
-  "contents": [
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/wi4OzLIj2sG7XsGm61AWvDeKmJzdGDaE5w5q4YoT.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "星滿意竹",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#樓中樓設計　#可加1-2床",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "4樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/3hxp4sUNk45K1omLdsMMasS48SZWDquh727g7OZM.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "星滿意竹",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#懶骨頭沙發區",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "4樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/w0U89mPqW7ukKc0m6W4nK3kAulIqpwHUo01sGChJ.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "星滿意竹",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#半露天泡湯池",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "4樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/VuUG95980XtFefVLx9GqSspvakxV5VZvQkEkNTVp.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "有View最美",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#塌塌米觀景區",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "3樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/t2t5SdOoAI4xkufXNPYGXKxcyNGQnbBSwgQ5Iay9.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "有View最美",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#一般雙人浴池　#對外窗",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "3樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/Ef0yamZ8CE3v8yF2Dnaid7u0Hud1VG76Y9yHxclJ.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "日式簡約",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#室內沙發區",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "3樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/AGos5YRaqBlYUr6iDOZ6nYS6keXQXihntYZHTrXe.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "日式簡約",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#下崁式浴池　#泡起來較深",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "3樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/A8TwoY357ZoukAfOIy74xZ9R5sdWWsU9S2BKCTIW.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "悠悠時光",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#四人房　#兩張標準雙人床",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "2樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    },
-    {
-      "type": "bubble",
-      "size": "giga",
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "image",
-            "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/4x1bKa0P87CVPKkyMNmNbArrnXsmRoUcNVigu7GE.jpeg",
-            "size": "full",
-            "aspectMode": "cover",
-            "aspectRatio": "2:2",
-            "gravity": "top"
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "box",
-                "layout": "vertical",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "悠悠時光",
-                    "size": "xl",
-                    "color": "#ffffff",
-                    "weight": "bold"
-                  }
-                ]
-              },
-              {
-                "type": "box",
-                "layout": "baseline",
-                "contents": [
-                  {
-                    "type": "text",
-                    "text": "#一般雙人浴池　#對外窗",
-                    "color": "#ebebeb",
-                    "size": "sm",
-                    "flex": 0,
-                    "wrap": True
-                  }
-                ],
-                "spacing": "lg"
-              }
-            ],
-            "position": "absolute",
-            "offsetBottom": "0px",
-            "offsetStart": "0px",
-            "offsetEnd": "0px",
-            "paddingAll": "20px",
-            "paddingTop": "18px",
-            "background": {
-              "type": "linearGradient",
-              "angle": "0deg",
-              "startColor": "#00000099",
-              "endColor": "#00000000"
-            }
-          },
-          {
-            "type": "box",
-            "layout": "vertical",
-            "contents": [
-              {
-                "type": "text",
-                "text": "2樓",
-                "color": "#ffffff",
-                "align": "center",
-                "size": "md"
-              }
-            ],
-            "position": "absolute",
-            "cornerRadius": "20px",
-            "offsetTop": "18px",
-            "backgroundColor": "#95CACA",
-            "offsetStart": "18px",
-            "height": "25px",
-            "width": "53px"
-          }
-        ],
-        "paddingAll": "0px"
-      }
-    }
-  ]
-}
-            line_flex_str = json.dumps(line_flex_json)
-            line_bot_api.reply_message(
-                ReplyMessageRequest(
-                    reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='空間介紹',contents=FlexContainer.from_json(line_flex_str))]
-                )
-            )
-            
         elif text =='#包棟方案說明':
             line_flex_json = {
   "type": "carousel",
@@ -2659,94 +1880,83 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='包棟方案說明',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-        elif text =='#房型介紹':
-        line_flex_json = {
-      "type": "bubble",
-      "hero": {
-        "type": "image",
-        "size": "full",
-        "aspectRatio": "2:2",
-        "aspectMode": "cover",
-        "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg"
+                    elif text =='房型介紹test':
+            line_flex_json = {
+  "type": "bubble",
+  "hero": {
+    "type": "image",
+    "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/w0U89mPqW7ukKc0m6W4nK3kAulIqpwHUo01sGChJ.jpeg",
+    "size": "full",
+    "aspectRatio": "2:2",
+    "aspectMode": "cover"
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "text",
+        "text": "分館拾光",
+        "weight": "bold",
+        "size": "xl",
+        "align": "center"
       },
-      "body": {
+      {
         "type": "box",
         "layout": "vertical",
+        "margin": "lg",
         "spacing": "sm",
         "contents": [
           {
             "type": "text",
-            "text": "鄉道茶語｜",
-            "wrap": True,
-            "weight": "bold",
-            "size": "xl",
-            "gravity": "top",
-            "align": "center",
-            "contents": [
-              {
-                "type": "span",
-                "text": "居所篇章｜"
-              },
-              {
-                "type": "span",
-                "text": "Room Types",
-                "size": "lg"
-              }
-            ]
-          },
-          {
-            "type": "box",
-            "layout": "baseline",
-            "contents": []
-          },
-          {
-            "type": "text",
-            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
-            "wrap": True,
-            "size": "xs"
-          }
-        ]
-      },
-      "footer": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "沉香房",
-              "text": "#沉香房型資訊"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "檀香房",
-              "text": "#檀香房型資訊"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#艾草房型資訊",
-              "label": "艾草房"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#入住須知",
-              "label": "入住須知"
-            }
+            "text": "松風輕語，溫泉映月，一隅寧靜，拾起光陰的柔和溫度。置身於此，便是與自然共鳴的美好時刻。",
+            "size": "sm",
+            "margin": "none",
+            "wrap": True
           }
         ]
       }
-    }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "sm",
+    "contents": [
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "空間介紹",
+          "text": "#空間介紹"
+        }
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "溫泉湯屋",
+          "text": "#溫泉湯屋"
+        }
+      },
+      {
+        "type": "button",
+        "style": "link",
+        "height": "sm",
+        "action": {
+          "type": "message",
+          "label": "私訊人工預約",
+          "text": "#私訊人工預約-松"
+        }
+      }
+    ],
+    "flex": 0
+  }
+}
             line_flex_str = json.dumps(line_flex_json)
             line_bot_api.reply_message(
                 ReplyMessageRequest(
