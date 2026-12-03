@@ -68,172 +68,6 @@ def handle_message(event):
         "size": "full",
         "aspectRatio": "2:2",
         "aspectMode": "cover",
-        "url": "https://i.imgur.com/TZZorzt.jpeg"
-      },
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "text",
-            "text": "鄉道茶語｜",
-            "wrap": True,
-            "weight": "bold",
-            "size": "xl",
-            "gravity": "top",
-            "align": "center",
-            "contents": [
-              {
-                "type": "span",
-                "text": "鄉道茶屋｜"
-              },
-              {
-                "type": "span",
-                "text": "About",
-                "size": "lg"
-              }
-            ]
-          },
-          {
-            "type": "box",
-            "layout": "baseline",
-            "contents": []
-          },
-          {
-            "type": "text",
-            "text": "一條鄉道，連接著田野與茶香；一間茶屋，安放著歲月與風聲。在這裡，時間慢了下來，讓人得以停步，細品茶湯、靜聽自然，尋回心之所安。",
-            "wrap": True,
-            "size": "xs"
-          }
-        ]
-      },
-      "footer": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "xxl",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "初心理念",
-              "text": "#初心理念"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "環境一隅",
-              "text": "#環境一隅"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#常見問題",
-              "label": "常見問題"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "type": "bubble",
-      "hero": {
-        "type": "image",
-        "size": "full",
-        "aspectRatio": "2:2",
-        "aspectMode": "cover",
-        "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg"
-      },
-      "body": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "text",
-            "text": "鄉道茶語｜",
-            "wrap": True,
-            "weight": "bold",
-            "size": "xl",
-            "gravity": "top",
-            "align": "center",
-            "contents": [
-              {
-                "type": "span",
-                "text": "居所篇章｜"
-              },
-              {
-                "type": "span",
-                "text": "Room Types",
-                "size": "lg"
-              }
-            ]
-          },
-          {
-            "type": "box",
-            "layout": "baseline",
-            "contents": []
-          },
-          {
-            "type": "text",
-            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
-            "wrap": True,
-            "size": "xs"
-          }
-        ]
-      },
-      "footer": {
-        "type": "box",
-        "layout": "vertical",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "沉香房",
-              "text": "#沉香房型資訊"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "檀香房",
-              "text": "#檀香房型資訊"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#艾草房型資訊",
-              "label": "艾草房"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "text": "#入住須知",
-              "label": "入住須知"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "type": "bubble",
-      "hero": {
-        "type": "image",
-        "size": "full",
-        "aspectRatio": "2:2",
-        "aspectMode": "cover",
         "url": "https://i.imgur.com/cfRzPMZ.jpeg"
       },
       "body": {
@@ -283,16 +117,16 @@ def handle_message(event):
             "type": "button",
             "action": {
               "type": "message",
-              "label": "鄉道地址",
-              "text": "#鄉道地址"
+              "label": "路線指引",
+              "text": "#路線指引"
             }
           },
           {
             "type": "button",
             "action": {
-              "type": "uri",
-              "label": "開車必看",
-              "uri": "https://www.youtube.com/playlist?list=PLcWAIlKa95I9BWt9o5phqdXyiyFEASMex"
+              "type": "message",
+              "label": "導航影片",
+              "text": "#導航影片"
             }
           },
           {
@@ -362,24 +196,103 @@ def handle_message(event):
             "type": "button",
             "action": {
               "type": "message",
-              "label": "鄉道散步地圖",
-              "text": "#鄉道散步地圖"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "uri",
-              "label": "宜蘭精選景點地圖",
-              "uri": "http://reurl.cc/zpj9p6"
+              "label": "管家美食推薦",
+              "text": "#管家美食推薦"
             }
           },
           {
             "type": "button",
             "action": {
               "type": "message",
-              "text": "#管家深度漫遊",
-              "label": "管家深度漫遊"
+              "label": "深度漫遊體驗",
+              "text": "#深度漫遊體驗"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#私藏咖啡廳",
+              "label": "#私藏咖啡廳"
+            }
+          }
+        ]
+      }
+    },
+      {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "size": "full",
+        "aspectRatio": "2:2",
+        "aspectMode": "cover",
+        "url": "https://liveyilan.com/wp-content/uploads/2025/04/進入官網-2.png"
+      },
+      "body": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "text",
+            "text": "鄉道茶語｜",
+            "wrap": True,
+            "weight": "bold",
+            "size": "xl",
+            "gravity": "top",
+            "align": "center",
+            "contents": [
+              {
+                "type": "span",
+                "text": "常見問題｜"
+              },
+              {
+                "type": "span",
+                "text": "Q&A",
+                "size": "lg"
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "contents": []
+          },
+          {
+            "type": "text",
+            "text": "我們整理了入住小提醒，願每位遠道而來的旅人，都能安心抵達、自在停留。",
+            "wrap": True,
+            "size": "xs"
+          }
+        ]
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "xxl",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "入住時間",
+              "text": "#入住時間"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "暖心服務",
+              "text": "#暖心服務"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#鄉道早餐",
+              "label": "#鄉道早餐"
             }
           }
         ]
@@ -477,7 +390,7 @@ def handle_message(event):
   "type": "bubble",
   "hero": {
     "type": "image",
-    "url": "https://i.imgur.com/TZZorzt.jpeg",
+    "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg",
     "size": "full",
     "aspectRatio": "2:2",
     "aspectMode": "cover"
