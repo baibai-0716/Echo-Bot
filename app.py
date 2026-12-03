@@ -147,7 +147,7 @@ def handle_message(event):
         "size": "full",
         "aspectRatio": "2:2",
         "aspectMode": "cover",
-        "url": "https://liveyilan.com/wp-content/uploads/2024/08/187979-696x522.jpg"
+        "url": "https://liveyilan.com/wp-content/uploads/2026/12/line_oa_chat_261203_151700.jpg"
       },
       "body": {
         "type": "box",
