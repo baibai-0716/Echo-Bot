@@ -57,7 +57,7 @@ def handle_message(event):
     text = event.message.text
     with ApiClient(configuration) as api_client:
         line_bot_api = MessagingApi(api_client)
-        if text == '探尋鄉道':
+        if text == '入住指南':
             line_flex_json = {
   "type": "carousel",
   "contents": [
@@ -391,23 +391,18 @@ def handle_message(event):
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
+                    messages=[FlexMessage(alt_text='入住指南',contents=FlexContainer.from_json(line_flex_str))]
                 )
             ) 
-        elif text =='預約一場慢旅':
+        elif text =='探尋鄉道':
             line_flex_json = {
   "type": "bubble",
-  "size": "mega",
   "hero": {
     "type": "image",
-    "url": "https://liveyilan.com/wp-content/uploads/2025/04/進入官網-2.png",
+    "url": "https://i.imgur.com/TZZorzt.jpeg",
     "size": "full",
     "aspectRatio": "2:2",
-    "aspectMode": "cover",
-    "action": {
-      "type": "uri",
-      "uri": "https://liveyilan.com/countryroad/"
-    }
+    "aspectMode": "cover"
   },
   "body": {
     "type": "box",
@@ -415,77 +410,57 @@ def handle_message(event):
     "contents": [
       {
         "type": "text",
-        "text": "預約一場慢旅",
+        "text": "居所篇章｜Room Types",
         "weight": "bold",
         "size": "xl",
         "align": "center"
       },
       {
         "type": "box",
-        "layout": "baseline",
+        "layout": "vertical",
+        "margin": "lg",
+        "spacing": "sm",
         "contents": [
           {
             "type": "text",
-            "text": "預約一場慢旅，為身心留白。輕點指間，茶香與田野已在遠方靜候您的到來。",
-            "size": "xs",
-            "wrap": True,
-            "margin": "none"
+            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
+            "size": "sm",
+            "margin": "none",
+            "wrap": True
           }
         ]
       }
-    ],
-    "spacing": "sm"
+    ]
   },
   "footer": {
     "type": "box",
-    "layout": "horizontal",
+    "layout": "vertical",
     "spacing": "sm",
     "contents": [
       {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "button",
+        "type": "button",
             "action": {
               "type": "message",
-              "label": "優惠方案說明",
-              "text": "#優惠方案說明"
-            },
-            "margin": "none"
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "包棟方案說明",
-              "text": "#包棟方案說明"
-            }
-          }
-        ]
+              "text": "#初心理念",
+              "label": "初心理念"
+        }
       },
       {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "button",
+        "type": "button",
             "action": {
-              "type": "uri",
-              "label": "鄉道線上預約",
-              "uri": "https://booking.owlting.com/countryroad?lang=zh_TW&adult=1&child=0&infant=0"
-            }
-          },
+              "type": "message",
+              "text": "#環境一隅",
+              "label": "環境一隅"
+        }
+      },
           {
             "type": "button",
             "action": {
               "type": "message",
-              "label": "私訊人工預約",
-              "text": "#私訊人工預約-鄉"
+              "text": "#常見問題",
+              "label": "常見問題"
             }
           }
-        ]
-      }
     ],
     "flex": 0
   }
@@ -494,10 +469,10 @@ def handle_message(event):
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='預約一場慢旅',contents=FlexContainer.from_json(line_flex_str))]
+                    messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-        elif text =='#房型介紹TEST':
+        elif text =='#房型介紹':
             line_flex_json = {
   "type": "bubble",
   "hero": {
@@ -574,8 +549,8 @@ def handle_message(event):
             "type": "button",
             "action": {
               "type": "message",
-              "text": "#常見問題",
-              "label": "常見問題"
+              "text": "#入住須知",
+              "label": "入住須知"
             }
           }
     ],
