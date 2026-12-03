@@ -399,7 +399,7 @@ def handle_message(event):
   "type": "bubble",
   "hero": {
     "type": "image",
-    "url": "https://i.imgur.com/TZZorzt.jpeg",
+    "url": "https://liveyilan.com/wp-content/uploads/2026/12/DSC0755_00682-柔化-min-e1796197220833.jpg",
     "size": "full",
     "aspectRatio": "2:2",
     "aspectMode": "cover"
@@ -410,7 +410,7 @@ def handle_message(event):
     "contents": [
       {
         "type": "text",
-        "text": "居所篇章｜Room Types",
+        "text": "鄉道茶屋｜About",
         "weight": "bold",
         "size": "xl",
         "align": "center"
@@ -423,7 +423,7 @@ def handle_message(event):
         "contents": [
           {
             "type": "text",
-            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
+            "text": "一條鄉道，連接著田野與茶香；一間茶屋，安放著歲月與風聲。在這裡，時間慢了下來，讓人得以停步，細品茶湯、靜聽自然，尋回心之所安。",
             "size": "sm",
             "margin": "none",
             "wrap": True
