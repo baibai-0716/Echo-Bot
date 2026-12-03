@@ -394,193 +394,6 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='探尋鄉道',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-        elif text =='預約一場慢旅':
-            line_flex_json = {
-  "type": "bubble",
-  "size": "mega",
-  "hero": {
-    "type": "image",
-    "url": "https://liveyilan.com/wp-content/uploads/2025/04/進入官網-2.png",
-    "size": "full",
-    "aspectRatio": "2:2",
-    "aspectMode": "cover",
-    "action": {
-      "type": "uri",
-      "uri": "https://liveyilan.com/countryroad/"
-    }
-  },
-  "body": {
-    "type": "box",
-    "layout": "vertical",
-    "contents": [
-      {
-        "type": "text",
-        "text": "預約一場慢旅",
-        "weight": "bold",
-        "size": "xl",
-        "align": "center"
-      },
-      {
-        "type": "box",
-        "layout": "baseline",
-        "contents": [
-          {
-            "type": "text",
-            "text": "預約一場慢旅，為身心留白。輕點指間，茶香與田野已在遠方靜候您的到來。",
-            "size": "xs",
-            "wrap": True,
-            "margin": "none"
-          }
-        ]
-      }
-    ],
-    "spacing": "sm"
-  },
-  "footer": {
-    "type": "box",
-    "layout": "horizontal",
-    "spacing": "sm",
-    "contents": [
-      {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "優惠方案說明",
-              "text": "#優惠方案說明"
-            },
-            "margin": "none"
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "包棟方案說明",
-              "text": "#包棟方案說明"
-            }
-          }
-        ]
-      },
-      {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [
-          {
-            "type": "button",
-            "action": {
-              "type": "uri",
-              "label": "鄉道線上預約",
-              "uri": "https://booking.owlting.com/countryroad?lang=zh_TW&adult=1&child=0&infant=0"
-            }
-          },
-          {
-            "type": "button",
-            "action": {
-              "type": "message",
-              "label": "私訊人工預約",
-              "text": "#私訊人工預約-鄉"
-            }
-          }
-        ]
-      }
-    ],
-    "flex": 0
-  }
-}
-            line_flex_str = json.dumps(line_flex_json)
-            line_bot_api.reply_message(
-                ReplyMessageRequest(
-                    reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='預約一場慢旅',contents=FlexContainer.from_json(line_flex_str))]
-                )
-            )
-        elif text =='分館拾光':
-            line_flex_json = {
-  "type": "bubble",
-  "hero": {
-    "type": "image",
-    "url": "https://static.owlting.com/booking/image/h/d1afba1c-30f3-423c-9b65-a6922af450fe/images/w0U89mPqW7ukKc0m6W4nK3kAulIqpwHUo01sGChJ.jpeg",
-    "size": "full",
-    "aspectRatio": "2:2",
-    "aspectMode": "cover"
-  },
-  "body": {
-    "type": "box",
-    "layout": "vertical",
-    "contents": [
-      {
-        "type": "text",
-        "text": "分館拾光",
-        "weight": "bold",
-        "size": "xl",
-        "align": "center"
-      },
-      {
-        "type": "box",
-        "layout": "vertical",
-        "margin": "lg",
-        "spacing": "sm",
-        "contents": [
-          {
-            "type": "text",
-            "text": "松風輕語，溫泉映月，一隅寧靜，拾起光陰的柔和溫度。置身於此，便是與自然共鳴的美好時刻。",
-            "size": "sm",
-            "margin": "none",
-            "wrap": True
-          }
-        ]
-      }
-    ]
-  },
-  "footer": {
-    "type": "box",
-    "layout": "vertical",
-    "spacing": "sm",
-    "contents": [
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "空間介紹",
-          "text": "#空間介紹"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "溫泉湯屋",
-          "text": "#溫泉湯屋"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "私訊人工預約",
-          "text": "#私訊人工預約-松"
-        }
-      }
-    ],
-    "flex": 0
-  }
-}
-            line_flex_str = json.dumps(line_flex_json)
-            line_bot_api.reply_message(
-                ReplyMessageRequest(
-                    reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='分館拾光',contents=FlexContainer.from_json(line_flex_str))]
-                )
-            )
         elif text =='#艾草房型資訊':
             line_flex_json = {
   "type": "carousel",
@@ -2752,6 +2565,7 @@ def handle_message(event):
                     messages=[FlexMessage(alt_text='空間介紹',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
+            
         elif text =='#包棟方案說明':
             line_flex_json = {
   "type": "carousel",
@@ -2846,139 +2660,97 @@ def handle_message(event):
                 )
             )
         elif text =='#房型介紹':
-            line_flex_json = {
-  "type": "bubble",
-  "hero": {
-    "type": "image",
-    "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg",
-    "size": "full",
-    "aspectRatio": "2:2",
-    "aspectMode": "cover",
-    "margin": "none",
-    "offsetTop": "none",
-    "offsetBottom": "none"
-  },
-  "body": {
-    "type": "box",
-    "layout": "vertical",
-    "contents": [
-      {
-        "type": "text",
-        "text": "房型介紹｜Room Types",
-        "size": "xl",
-        "align": "center",
-        "weight": "bold",
-        "offsetTop": "none",
-        "wrap": true
+        line_flex_json = {
+      "type": "bubble",
+      "hero": {
+        "type": "image",
+        "size": "full",
+        "aspectRatio": "2:2",
+        "aspectMode": "cover",
+        "url": "https://liveyilan.com/wp-content/uploads/2016/02/DSC9053_00714-1-1-min.jpg"
       },
-      {
-        "type": "box",
-        "layout": "baseline",
-        "margin": "md",
-        "contents": []
-      },
-      {
+      "body": {
         "type": "box",
         "layout": "vertical",
-        "margin": "lg",
         "spacing": "sm",
         "contents": [
           {
-            "type": "box",
-            "layout": "baseline",
-            "spacing": "sm",
+            "type": "text",
+            "text": "鄉道茶語｜",
+            "wrap": True,
+            "weight": "bold",
+            "size": "xl",
+            "gravity": "top",
+            "align": "center",
             "contents": [
               {
-                "type": "text",
-                "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
-                "wrap": true,
-                "color": "#666666",
-                "size": "xs",
-                "flex": 5,
-                "offsetTop": "none"
+                "type": "span",
+                "text": "居所篇章｜"
+              },
+              {
+                "type": "span",
+                "text": "Room Types",
+                "size": "lg"
               }
             ]
+          },
+          {
+            "type": "box",
+            "layout": "baseline",
+            "contents": []
+          },
+          {
+            "type": "text",
+            "text": "一室一景，靜候遠人。晨曦灑落木窗，微風輕拂茶香，每一間房都是詩意的棲居，安放身心，靜享時光的溫柔流轉。",
+            "wrap": True,
+            "size": "xs"
+          }
+        ]
+      },
+      "footer": {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "sm",
+        "contents": [
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "沉香房",
+              "text": "#沉香房型資訊"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "label": "檀香房",
+              "text": "#檀香房型資訊"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#艾草房型資訊",
+              "label": "艾草房"
+            }
+          },
+          {
+            "type": "button",
+            "action": {
+              "type": "message",
+              "text": "#入住須知",
+              "label": "入住須知"
+            }
           }
         ]
       }
-    ]
-  },
-  "footer": {
-    "type": "box",
-    "layout": "vertical",
-    "spacing": "none",
-    "contents": [
-      {
-        "type": "button",
-        "action": {
-          "type": "message",
-          "label": "沉香房",
-          "text": "#沉香房型資訊"
-        },
-        "height": "sm",
-        "margin": "none"
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "檀香房",
-          "text": "#檀香房型資訊"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "艾草房",
-          "text": "#艾草房型資訊"
-        }
-      },
-      {
-        "type": "button",
-        "style": "link",
-        "height": "sm",
-        "action": {
-          "type": "message",
-          "label": "入住須知",
-          "text": "#入住須知"
-        }
-      },
-      {
-        "type": "box",
-        "layout": "vertical",
-        "contents": [],
-        "margin": "sm"
-      }
-    ],
-    "flex": 0,
-    "margin": "none",
-    "borderWidth": "none",
-    "offsetTop": "xs",
-    "offsetBottom": "xs",
-    "offsetStart": "xs",
-    "offsetEnd": "xs",
-    "paddingAll": "xs",
-    "paddingTop": "none",
-    "paddingBottom": "none",
-    "paddingStart": "none",
-    "paddingEnd": "none"
-  },
-  "size": "mega",
-  "styles": {
-    "hero": {},
-    "footer": {}
-  }
-}
+    }
             line_flex_str = json.dumps(line_flex_json)
             line_bot_api.reply_message(
                 ReplyMessageRequest(
                     reply_token=event.reply_token,
-                    messages=[FlexMessage(alt_text='房型資訊',contents=FlexContainer.from_json(line_flex_str))]
+                    messages=[FlexMessage(alt_text='房型介紹',contents=FlexContainer.from_json(line_flex_str))]
                 )
             )
-
